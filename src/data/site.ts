@@ -11,7 +11,10 @@ export const SITE = {
     { label: "Print", href: "/category/printing-packaging/" },
     { label: "Photo & Video", href: "/category/photography-videography/" },
     { label: "Marketing", href: "/category/business-growth-marketing/" },
-    { label: "Hyderabad", href: "/category/hyderabad-business-guides/" }
+    { label: "Hyderabad", href: "/category/hyderabad-business-guides/" },
+    { label: "Print shop", href: "https://print.greystudio.online/" },
+    { label: "Fridge vinyl", href: "https://print.greystudio.online/product/fridge/premium-vinyl-sticker-branding" },
+    { label: "Main site", href: "https://www.greystudio.online/" }
   ]
 };
 

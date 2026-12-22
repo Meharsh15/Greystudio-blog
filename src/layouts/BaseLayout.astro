@@ -35,7 +35,7 @@ const socialImage = image ?? new URL("/og-default.svg", SITE.url).toString();
       <div class="footer-inner">
         <a class="wordmark" href="/">GREYSTUDIO<span>.</span></a>
         <p>Ideas and practical guides for businesses building their next chapter.</p>
-        <a class="footer-main-link" href="https://greystudio.online/">Visit GreyStudio main website ↗</a>
+        <div class="footer-links"><a class="footer-main-link" href="https://www.greystudio.online/">Main website ↗</a><a class="footer-main-link" href="https://print.greystudio.online/">Print shop ↗</a><a class="footer-main-link" href="https://print.greystudio.online/product/fridge/premium-vinyl-sticker-branding">Custom fridge vinyl ↗</a><a class="footer-main-link" href="https://wa.me/916281256601?text=Hi%20GreyStudio%2C%20I%20have%20a%20printing%20enquiry.">WhatsApp GreyStudio ↗</a></div>
         <span>© {new Date().getFullYear()} GreyStudio · Hyderabad, India</span>
       </div>
     </footer>
@@ -89,7 +89,7 @@ const socialImage = image ?? new URL("/og-default.svg", SITE.url).toString();
   .footer-inner{width:min(1160px,calc(100% - 48px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .footer-inner p,.footer-inner span{font-size:11px;color:#b8b8af}
   .footer-main-link{font-size:11px;font-weight:600;color:#f5f5ef;text-decoration:underline;text-underline-offset:4px}
-  .footer-main-link:hover{color:#c9b6a5}
+  .footer-main-link:hover{color:#c9b6a5}.footer-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
   .page-head{padding:70px 0 42px}
   .page-head h1{font-size:clamp(38px,5vw,60px);margin:14px 0}
   .page-head p{color:#6e6e66;max-width:650px;line-height:1.7}
